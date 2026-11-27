@@ -1,0 +1,3 @@
+- insert:
+    - id: homework-assistant
+      name: '@local/homework-assistant'

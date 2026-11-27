@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DSP homework assistant",
+    "description": "A digital signal processing homework assistant built around Gao Xiquan and Ding Yumei's Digital Signal Processing (5th edition, Xidian University Press). The knowledge base follows the textbook's chapters 1-9 and the lab chapter: 15 modules, 67 entries, each tagged with its chapter, covering sequences and systems, frequency-domain analysis (FT/Z-transform), DFT/FFT, network structures, IIR/FIR design, multirate, finite word length, implementation and labs, plus extensions in spectral estimation, adaptive filtering and transform-domain processing. It looks up formulas and pitfalls before answering. Photo solving: send a photo of the problem; the agent transcribes the sequences, specifications and units for confirmation, solves step by step and verifies numbers with a deterministic calculator, using the textbook notation (x(n), H(z), X(k)). The knowledge-base entry text is in Chinese. Open it from the book icon beside Settings in the left sidebar.",
+    "detail": "docs/DETAIL.md"
+  }
+}
